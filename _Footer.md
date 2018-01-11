@@ -1,1 +1,1 @@
-Wiki Footer
+ceurws@2018
