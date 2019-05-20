@@ -3,6 +3,7 @@ Excited to work with **ceurws** organization in affiliation with @EIS-Bonn on ou
 Currently we have two topics open for pursuing a thesis with our group described as below:
 
 ## Reflecting on the User Experience Challenges of CEUR Make GUI and Harnessing the Experience: CEUR Make GUI 
+&#x1F534; On Going Thesis work by [Vishnu Menon](https://github.com/vishnunmenon)
 
 > A suitable Bachelor/Master thesis project for anyone interested in Open Scholarly Publications, User Experience Design and Web and Semantic Web Technologies.
 
@@ -11,6 +12,7 @@ CEUR Make GUI is a graphical user interface for supporting the workflow for publ
 For the list of current publications please visit please view the [wiki page](https://github.com/ceurws/ceur-make-ui/wiki/Publications) and for a hollistic view of the tasks that you will be involved in, please have a look at [project board](https://github.com/ceurws/ceur-make-ui/projects/1). It's just not a a picture in dreams, it's a reality and you can have a look at list of such artifacts at the [Demonstration of Live Artifacts Page](https://github.com/ceurws/ceur-make-ui/wiki/Demonstration-of-Live-Artifacts).
 
 ## Developing Collaborative Workspace for Workshop Editors: CEUR Make GUI 
+&#x1F535; Thesis Available 
 
 > A suitable Master thesis project for anyone interested in Open Scholarly Publications, User Experience Design, Computer Supported Collaborative Work and Web and Semantic Web Technologies.
 
