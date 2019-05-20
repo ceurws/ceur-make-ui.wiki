@@ -1,6 +1,6 @@
 Excited to work with **ceurws** organization in affiliation with @EIS-Bonn on our project CEUR MAKE Graphical User Interface.
 
-Currently we have two topics, one open for pursuing a thesis with our group and other one is an ongoing work as described as:
+Currently we have two topics, one open for pursuing a thesis with our group and other one is an ongoing work as described:
 
 ## Reflecting on the User Experience Challenges of CEUR Make GUI and Harnessing the Experience: CEUR Make GUI 
 &#x1F534; On Going Thesis work by [Vishnu Menon](https://github.com/vishnunmenon)
